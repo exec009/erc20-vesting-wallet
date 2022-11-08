@@ -9,5 +9,6 @@ import "./VestingWallet.sol";
 contract Token is VestingWallet {
     constructor(uint256 initialSupply) VestingWallet("VaultToken", "VLT") {
         _mint(msg.sender, initialSupply);
+        initiateVesting();
     }
 }
