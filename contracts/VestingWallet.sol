@@ -1,5 +1,5 @@
-// contracts/VestingToken.sol
-// SPDX-License-Identifier: GPL-3.0
+// contracts/VestingWallet.sol
+// SPDX-License-Identifier: MIT
 pragma solidity >=0.8.2 <0.9.0;
 
 import "../node_modules/@openzeppelin/contracts/token/ERC20/ERC20.sol";
